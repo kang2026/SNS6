@@ -1,0 +1,48 @@
+{
+  "profile": {
+    "name": "알렉스 강우",
+    "bio": "디지털 크리에이터 및 AI강사. 50+세대 디지털 전환을 돕고 제2의 인생을 탐구합니다. \n경기도 파주 거주.",
+    "imageSrc": "/uploads/2582a7771ba36377.jpg"
+  },
+  "links": [
+    {
+      "id": "1",
+      "label": "인스타그램",
+      "href": "https://www.instagram.com/dwkang888/",
+      "iconType": "instagram",
+      "iconBg": "bg-gradient-to-br from-purple-500 to-pink-500"
+    },
+    {
+      "id": "2",
+      "label": "유튜브",
+      "href": "https://www.youtube.com/@%EA%B0%95%EB%8F%99%EC%9A%B0-c1s",
+      "iconType": "youtube",
+      "iconBg": "bg-red-600"
+    },
+    {
+      "id": "4",
+      "label": "개인 블로그",
+      "href": "https://www.notion.so/276ba9be5f4780b5b4b5e8b10520d70b",
+      "iconType": "blog",
+      "iconBg": "bg-teal-500"
+    }
+  ],
+  "news": [
+    {
+      "id": "1",
+      "category": "사진",
+      "categoryColor": "text-indigo-500",
+      "title": "2024년 브이로그를 위한 새로운 카메라 세팅",
+      "time": "2시간 전",
+      "imageSrc": "/uploads/faaa59c6f117fac9.jpg"
+    },
+    {
+      "id": "2",
+      "category": "업데이트",
+      "categoryColor": "text-teal-500",
+      "title": "Web3 개발 학습 여정",
+      "time": "어제",
+      "imageSrc": "https://lh3.googleusercontent.com/aida-public/AB6AXuBNIBc7lWAgI1mAz69DEu8AbUWIl6aIZPCqc-VhO3G6o3c5GIbQRFgYNywkrA4aekeudN1v4K5L9fPV3XIuASuvtEozlc2OpekiKrmg-gM8Io9QEOS1vd62231alhoLZ_c7VKcyDIZkQzm7xxSuAto66pjKgkxfletuaUD2W3sqyqGILmo0IZo95G5f1asgnADJInXpSISR4Vv-dPoOFxOdsBMC_36owq81d0wyGHYEV6DCBandfZ9Pw3-gU5SaBh2V5-gsiUhINQ"
+    }
+  ]
+}
